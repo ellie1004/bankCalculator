@@ -1,0 +1,5 @@
+{
+  "name": "BankDiary Indemnity Calculator",
+  "description": "A high-precision integrated indemnity health insurance calculator for Korean insurance generations 1-4, supporting both inpatient and outpatient scenarios.",
+  "requestFramePermissions": []
+}
